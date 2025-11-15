@@ -15,12 +15,9 @@ Check out our calendar below to see all upcoming events, meetings, and celebrati
 
 <div class="student-card">
   <h2>Event Calendar</h2>
-  <iframe 
-    src="https://calendar.google.com/calendar/embed?src={{ calendarUrl }}&ctz=America%2FNew_York" 
-    style="border: 0; width: 100%; min-height: 600px;" 
-    frameborder="0" 
-    scrolling="no">
-  </iframe>
+  <div class="calendar-container">
+    <iframe src="https://calendar.google.com/calendar/embed?src=c_0a04a4b10e1102cdf30172767f3027f60e4ba3edc727de41630515d2dad92320%40group.calendar.google.com&ctz=America%2FNew_York" style="border: 0" width="100%" height="600" frameborder="0" scrolling="no"></iframe>
+  </div>
 </div>
 
 ## Past Events

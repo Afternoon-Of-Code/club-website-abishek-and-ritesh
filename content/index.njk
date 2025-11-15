@@ -3,46 +3,54 @@ const eleventyNavigation = {
 	key: "Home",
 	order: 1
 };
-
-const numberOfLatestPostsToShow = 3;
 ---
 <!--
 File: content/index.njk
-Purpose: Homepage content — lists the most recent posts and includes the posts list partial.
-Student notes: Edit this file to change the homepage content or alter which posts are shown. For styling, use `css/student.css` and add `.student-*` classes in your content.
+Purpose: Homepage content with hero section
 -->
-<div class="student-banner" style="background: #FFD700; color: #1B4332;">
-  <h1 style="margin-top: 0; color: #1B4332;">Welcome to SASS</h1>
-  <p style="margin-bottom: 0; font-size: 1.1em; font-weight: 500; color: #1B4332;">South Asian Student Society of Allegheny College</p>
-  <p style="margin-top: 0.5rem; margin-bottom: 0; font-size: 1em; color: #1B4332;">Celebrating Culture • Building Community • Creating Connections</p>
-</div>
+<section class="hero-section">
+  <div class="hero-background"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">WE'RE ALLEGHENY SASS.</h1>
+    <p class="hero-subtitle">We're here to provide inclusive community for everyone on campus</p>
+    <p class="hero-caption">YEP. THAT'S US IN THE BACKGROUND.</p>
+  </div>
+</section>
 
-<div class="student-card">
-  <h2>Join Our Vibrant Community</h2>
-  <p>The South Asian Student Society (SASS) at Allegheny College is a welcoming community dedicated to celebrating the rich diversity of South Asian cultures, fostering meaningful connections, and creating unforgettable experiences for all students.</p>
-  <p>Whether you're looking to connect with your heritage, learn about South Asian cultures, or simply be part of an inclusive community, SASS welcomes you with open arms.</p>
-  <p>
-    <a href="/join-us" class="student-btn">Join Us</a>
-    <a href="/about" class="student-btn student-btn-secondary" style="margin-left: 0.5rem;">Learn More</a>
-  </p>
-</div>
+<section style="padding: 4rem 2rem; max-width: 1200px; margin: 0 auto;">
+  <div class="student-card">
+    <h2>Welcome to SASS</h2>
+    <p>The <strong>South Asian Student Society (SASS)</strong> at Allegheny College is a vibrant community dedicated to celebrating South Asian culture, fostering connections, and creating an inclusive space for all students. Whether you're of South Asian heritage or simply interested in learning more about our rich traditions, we welcome you to join our family!</p>
+    <p><a href="/about" class="student-btn">Learn More About Us</a></p>
+  </div>
+</section>
 
-{% set postsCount = collections.posts | length %}
-{% if postsCount > 0 %}
-{% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
-<h2>Latest {{ latestPostsCount }} Post{% if latestPostsCount != 1 %}s{% endif %}</h2>
+<section style="padding: 2rem 2rem 4rem; max-width: 1200px; margin: 0 auto;">
+  <h2 style="text-align: center; margin-bottom: 2rem; color: var(--student-accent);">What We Do</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+    <div class="student-card">
+      <h3>Cultural Celebrations</h3>
+      <p>Join us for vibrant celebrations of Diwali, Holi, and other cultural festivals that bring our community together with food, music, dance, and traditional ceremonies.</p>
+    </div>
+    <div class="student-card">
+      <h3>Community Events</h3>
+      <p>From food festivals to movie nights, we host a variety of social gatherings that create opportunities for fun, fellowship, and meaningful connections.</p>
+    </div>
+    <div class="student-card">
+      <h3>Educational Programs</h3>
+      <p>Learn about South Asian history, art, literature, and contemporary issues through engaging workshops, discussions, and presentations.</p>
+    </div>
+  </div>
+</section>
 
-{% set postslist = collections.posts | head(-1 * numberOfLatestPostsToShow) %}
-{% set postslistCounter = postsCount %}
-{% include "postslist.njk" %}
-
-{% endif %}
-
-{# List every content page in the project #}
-{#
-<ul>
-	{%- for entry in collections.all %}
-	<li><a href="{{ entry.url }}"><code>{{ entry.url }}</code></a></li>
-	{%- endfor %}
-</ul>
-#}
+<section style="padding: 2rem 2rem 4rem; max-width: 1200px; margin: 0 auto; background: linear-gradient(135deg, rgba(255, 215, 0, 0.08), rgba(255, 107, 53, 0.06)); border-radius: var(--student-radius-lg);">
+  <h2 style="text-align: center; margin-bottom: 2rem; color: var(--student-accent);">Get Involved</h2>
+  <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+    <p style="font-size: 1.1rem; margin-bottom: 2rem;">Ready to be part of our community? Check out our upcoming events, join us at meetings, or reach out to learn more!</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+      <a href="/events" class="student-btn">View Events</a>
+      <a href="/join-us" class="student-btn student-btn-secondary">Join SASS</a>
+      <a href="/gallery" class="student-btn student-btn-tertiary">See Our Gallery</a>
+    </div>
+  </div>
+</section>

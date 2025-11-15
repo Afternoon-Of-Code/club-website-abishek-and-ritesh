@@ -1,7 +1,7 @@
 ---js
 const eleventyNavigation = {
 	key: "About",
-	order: 2
+	order: 7
 };
 ---
 # About SASS
@@ -26,11 +26,34 @@ Our organization has been instrumental in:
 
 SASS serves multiple purposes within the Allegheny College community:
 
-- **Cultural Celebration**: We organize cultural celebrations, festivals, and events that showcase the rich diversity of South Asian traditions, including Diwali, Holi, Eid, and other significant cultural observances
+- **Cultural Celebration**: We organize cultural celebrations, festivals, and events that showcase the rich diversity of South Asian traditions, including Diwali, Holi, Henna Nights, and other significant cultural observances
 - **Community Building**: We provide a welcoming space for South Asian students to connect, share experiences, and support one another through their college journey
 - **Educational Outreach**: We host workshops, discussions, and presentations to educate the campus community about South Asian cultures, history, and contemporary issues
 - **Social Connection**: From movie nights to food festivals, we create opportunities for fun, fellowship, and meaningful connections
 - **Advocacy**: We advocate for the needs and interests of South Asian students on campus
+
+## Board Members
+
+Meet the dedicated team leading SASS this year:
+
+<div class="student-card">
+  <h3>Executive Board</h3>
+  <ul style="list-style: none; padding: 0;">
+    <li style="margin-bottom: 0.75rem;"><strong>President:</strong> Shaun Colabawalla</li>
+    <li style="margin-bottom: 0.75rem;"><strong>Vice President:</strong> Samikchhya Pokhrel</li>
+    <li style="margin-bottom: 0.75rem;"><strong>Secretary:</strong> Hemani Alaparthi</li>
+    <li style="margin-bottom: 0.75rem;"><strong>Treasurer:</strong> Triyasree Katta</li>
+  </ul>
+</div>
+
+<div class="student-card">
+  <h3>Leadership Team</h3>
+  <ul style="list-style: none; padding: 0;">
+    <li style="margin-bottom: 0.75rem;"><strong>Events Manager:</strong> Kirandeep Khroud</li>
+    <li style="margin-bottom: 0.75rem;"><strong>Public Relations:</strong> Chezka Quinola</li>
+    <li style="margin-bottom: 0.75rem;"><strong>Recruitment Chair:</strong> Ritesh Ojha</li>
+  </ul>
+</div>
 
 ## Get Involved
 

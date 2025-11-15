@@ -41,18 +41,24 @@ Student notes:
 	<body>
 		<a href="#main" id="skip-link" class="visually-hidden">Skip to main content</a>
 
-		<header>
-			{#- Read more about `eleventy-navigation` at https://www.11ty.dev/docs/plugins/navigation/ #}
-			<nav>
-				<h2 class="visually-hidden">Top level navigation menu</h2>
-				<ul class="nav">
-				{%- for entry in collections.all | eleventyNavigation %}
-					<li class="nav-item"><a href="{{ entry.url }}"{% if entry.url == page.url %} aria-current="page"{% endif %}>{{ entry.title }}</a></li>
-				{%- endfor %}
-				</ul>
-			</nav>
-			<h1>{%- if title %}{{ title }}{%- else %}{{ metadata.title }}{%- endif %}</h1>
-   		<p>{% if description %}{{ description }}{% endif %}</p>
+		<header class="main-header">
+			<div class="header-content">
+				<div class="header-brand">
+					<a href="/" class="brand-link">
+			
+						<span class="brand-name">South Asian Student Society</span>
+					</a>
+				</div>
+				<nav class="main-nav">
+					<h2 class="visually-hidden">Top level navigation menu</h2>
+					<ul class="nav-list">
+					{%- for entry in collections.all | eleventyNavigation %}
+						<li class="nav-list-item"><a href="{{ entry.url }}"{% if entry.url == page.url %} aria-current="page"{% endif %}>{{ entry.title }}</a></li>
+					{%- endfor %}
+					</ul>
+				</nav>
+			</div>
+			<div class="header-divider"></div>
 		</header>
 
 		<main id="main">
