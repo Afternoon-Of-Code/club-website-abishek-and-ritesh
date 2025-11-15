@@ -1,11 +1,11 @@
 export default {
-	title: "Eleventy Base Blog v9",
+	title: "South Asian Student Society",
 	url: "https://example.com/",
 	language: "en",
-	description: "I am writing about my experiences as a naval navel-gazer.",
+	description: "South Asian Student Society (SASS) of Allegheny College - Celebrating South Asian culture, community, and connections.",
 	author: {
-		name: "Your Name Here",
-		email: "youremailaddress@example.com",
-		url: "https://example.com/about-me/"
+		name: "SASS - Allegheny College",
+		email: "sass@allegheny.edu",
+		url: "/about"
 	}
 }

@@ -11,17 +11,31 @@ File: content/index.njk
 Purpose: Homepage content — lists the most recent posts and includes the posts list partial.
 Student notes: Edit this file to change the homepage content or alter which posts are shown. For styling, use `css/student.css` and add `.student-*` classes in your content.
 -->
+<div class="student-banner" style="background: #FFD700; color: #1B4332;">
+  <h1 style="margin-top: 0; color: #1B4332;">Welcome to SASS</h1>
+  <p style="margin-bottom: 0; font-size: 1.1em; font-weight: 500; color: #1B4332;">South Asian Student Society of Allegheny College</p>
+  <p style="margin-top: 0.5rem; margin-bottom: 0; font-size: 1em; color: #1B4332;">Celebrating Culture • Building Community • Creating Connections</p>
+</div>
+
+<div class="student-card">
+  <h2>Join Our Vibrant Community</h2>
+  <p>The South Asian Student Society (SASS) at Allegheny College is a welcoming community dedicated to celebrating the rich diversity of South Asian cultures, fostering meaningful connections, and creating unforgettable experiences for all students.</p>
+  <p>Whether you're looking to connect with your heritage, learn about South Asian cultures, or simply be part of an inclusive community, SASS welcomes you with open arms.</p>
+  <p>
+    <a href="/join-us" class="student-btn">Join Us</a>
+    <a href="/about" class="student-btn student-btn-secondary" style="margin-left: 0.5rem;">Learn More</a>
+  </p>
+</div>
+
 {% set postsCount = collections.posts | length %}
+{% if postsCount > 0 %}
 {% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
-<h1>Latest {{ latestPostsCount }} Post{% if latestPostsCount != 1 %}s{% endif %}</h1>
+<h2>Latest {{ latestPostsCount }} Post{% if latestPostsCount != 1 %}s{% endif %}</h2>
 
 {% set postslist = collections.posts | head(-1 * numberOfLatestPostsToShow) %}
 {% set postslistCounter = postsCount %}
 {% include "postslist.njk" %}
 
-{% set morePosts = postsCount - numberOfLatestPostsToShow %}
-{% if morePosts > 0 %}
-<p>{{ morePosts }} more post{% if morePosts != 1 %}s{% endif %} can be found in <a href="blog.njk">the archive</a>.</p>
 {% endif %}
 
 {# List every content page in the project #}

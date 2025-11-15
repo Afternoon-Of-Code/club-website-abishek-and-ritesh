@@ -12,7 +12,6 @@ Student notes:
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<title>{{ title or metadata.title }}</title>
 		<meta name="description" content="{{ description or metadata.description }}">
-		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
 		<meta name="generator" content="{{ eleventy.generator }}">
 		{#-
 		Plain-text bundles are provided via the `eleventy-plugin-bundle` plugin:
@@ -63,6 +62,7 @@ Student notes:
 		</main>
 
 		<footer>
+			<p><strong>South Asian Student Society (SASS)</strong> - Allegheny College</p>
 			<p><em>Built with <a href="https://www.11ty.dev/">{{ eleventy.generator }}</a> and <a href="https://simplecss.org">Simple.css</a></em></p>
 		</footer>
 
